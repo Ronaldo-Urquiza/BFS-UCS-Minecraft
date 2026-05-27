@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 991,
+      "minecraft:time_since_rest": 376940,
+      "minecraft:walk_one_cm": 15556,
+      "minecraft:total_world_time": 468330,
+      "minecraft:leave_game": 34,
+      "minecraft:fly_one_cm": 587096,
+      "minecraft:crouch_one_cm": 1144,
+      "minecraft:sneak_time": 2990,
+      "minecraft:play_time": 376940,
+      "minecraft:jump": 82,
+      "minecraft:time_since_death": 376940,
+      "minecraft:drop": 11
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 5,
+      "minecraft:redstone_block": 5,
+      "minecraft:flowering_azalea_leaves": 566,
+      "minecraft:warped_stairs": 3,
+      "minecraft:warped_hyphae": 48
+    },
+    "minecraft:dropped": {
+      "minecraft:redstone_block": 11
+    }
+  },
+  "DataVersion": 4671
+}
