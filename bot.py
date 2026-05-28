@@ -18,7 +18,7 @@ Vec3 = require("vec3")             # representa coordenadas 3D // ex: Vec3(x, y,
 START = (-13, -63, -18) # onde spawna
 END   = (17,  -63,  22) # onde tem que chegar
  
-ALGORITMO = "ucs" # opções: "bfs" ou "ucs" 
+ALGORITMO = "bfs" # opções: "bfs" ou "ucs" 
 
 LOMBADA = {"warped_hyphae"} #define tipo de bloco usado para construir lombada
 
@@ -200,7 +200,7 @@ def criar_bot():
     bot = mineflayer.createBot({
         "username": "Robot",  # nome do bot no servidor
         "host": "127.0.0.1",  # endereco do servidor (local)
-        "port": 56953,  # <---------------------------- PORTA DO SERVIDOR
+        "port": 58703,  # <---------------------------- PORTA DO SERVIDOR
         "version": "1.21.11", # versão do minecraft
         "auth": "offline",    # sem autenticacao da microsoft
         "hideErrors": False   # não mostra erros no terminal
